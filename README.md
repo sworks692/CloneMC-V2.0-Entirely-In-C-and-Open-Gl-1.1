@@ -77,6 +77,11 @@ Compiling/Development Instructions If Needed: If edits in the src folder and oth
 
 ### This project is kind of just a side project. The documentation could help people if they want to build like an efficient CAD program which is recommended.
 
+## Extreme Examples of CloneMC running on extremely old hardware
+
+<img width="1024" height="768" alt="windowsnttest" src="https://github.com/user-attachments/assets/c9e8e13b-d3ab-4e07-b3b3-5f33c7ee4fa2" />
+Running on Windows NT 4.0 on software open gl 1.1 rendering, 128mb ram, and Pentium 3
+
 Example of Implementation: World Generation includes Java-derived behavior for:
 
 Seeded deterministic generation
