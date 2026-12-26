@@ -5,9 +5,21 @@ The github repo is a bit of a mess, but could be fixed soon
 
 ## Recommended to Extract Zip Folder With 7-zip and RENAME EXECUTABLE TO SOMETHING SHORTER as it may fail on some systems, it is recommended before starting the game to change the performance setting to Max FPS before creating/loading a world. Removing sounds/music subfolders in main asset folder can help with performance. Make sure before starting a world to currently disable "New Rendering" for Legacy Rendering as this is the most stable currently, especially in older systems. 
 
-## Update: CloneMC V150 and beyond should be more stable overall and have better mechanics and performance instead of lag of placing or breaking blocks for example in older versions. If however, these don't work correctly with good performance for some reason, try using the older versions like V135 or V146. Many newer features/blocks/items were also refined and able to work as intended with proper mechanics and lighting updates, as well as especially better network implementations and functionality, including the rendering chunks bug while still being faithful to beta 1.7.3 gameplay and having the same requirements as the last version. There is even a toggle button for sprinting in singleplayer worlds, and the newer implementations of tool durability and breaking of stone/wooden stairs, slabs, and more. In the V5 version, there is better implementations of texture uv mapping, villages, textures, potions, old end dimension, and more were added.
+## Update: COMPLETE Major Overhaul to CloneMC, including in Smooth AO lighting, chunk rendering/optimizations, quality improvements in the game such as proper player animations, particle effects, dimension fixes, and so much more which are all considered complete. 
+
+Smooth Lighting Figured out With Open GL_Smooth functions for directional shading which calculates brightness individually for each of the four vertices of a block face
+
+<img width="1280" height="649" alt="2026-11-11_18 44 56" src="https://github.com/user-attachments/assets/22a200cd-08ba-4dce-ba14-cc2a23ed9c78" />
+
+Chunk Rendering Optimizations and Optional Massive Accleration with Open GL 1.5 VBOS
+<img width="1280" height="720" alt="2026-12-23_16 17 27" src="https://github.com/user-attachments/assets/ef7aabfc-03a1-4df4-9f3c-49b18e7675f6" />
+
+This was because CloneMC had terrain in 16x16x16 rendering sections which during mesh generation exmaine each of these blocks for hidden faces, generating visbily textured block faces, and to calcualte lighting. Frustum culling helped remove sections out of camer'as viweiwng volume a little while caching gemeortry and per frame rebuilding budjects to reduce CPU workload mainly and frame spikes. What Open Gl 1.5 does with the helps of VBOs, allows functions of glBufferSubData and glMultiDrawArrays to reduce CPU to GPU communication and to remain in graphics memory for repeated rendering. This alone increased frames by over 3X
+
 
 <img width="959" height="484" alt="Screenshot 2026-07-15 175633" src="https://github.com/user-attachments/assets/d742c675-1356-46f3-a832-6e696a3c0f0e" />
+
+
 
 ### In the beginning of the project, I used a tool that changed the extension of the files from .java to .c which also deleted all of its main data while leaving a bunch of its own junk metadata for some reason. Then over time using the initial java files from beta 1.7.3 and even release 1.2 which was made and implemented into the program using ONLY CLEAN ROOM IMPLEMENTATIONS AND REVERSE ENGINEERING, IT WAS ABLE TO GET THIS FAR. A COMPLETE PORT OF A JAVA FILE TO C FILES WAS LABELED AS DIRECT C89 PORT OF A JAVA FILE AND THE MANY METADATA FILES KEPT THE JUNK METADATA, EVEN IF THERE WAS SOME IMPLEMENTED CODE WRITTEN. 
 
@@ -47,7 +59,7 @@ How to add new blocks, items, entities, recipes, and screens
 
 Compiling/Development Instructions If Needed: If edits in the src folder and other files needed are done, install Open Watcom V2.0 compiler, and copy the src folder, linker file, makefile.wat, and project2finalalpharecreation.c, and from C:\Watcom, run owsetenv.bat which is curucial for activating build enviornment, then copy files into the C:\Watcom\binnt64 directory or the binnt in 32 bit systems then run wmake -f Makefile.wat and if everything goes right, it should produce an exe file in the binnt64/binnt folder where it should be placed in the same folder as where the assets folder in located. Make sure to delete the project2finalalpharecreation.obj file before starting another wmake command. 
 
-### This project is kind of just a side project really and development may not reach far as I am pretty sure Beta 1.7.3, the full java version, can work fine if not a bit better on Windows 98/2000/Xp Systems because of how old it was and even newer versions of the game to work on them, but it was still a cool project, and the documentation could help people if they want to build like an efficient CAD program which is recommended.
+### This project is kind of just a side project. The documentation could help people if they want to build like an efficient CAD program which is recommended.
 
 Example of Implementation: World Generation includes Java-derived behavior for:
 
