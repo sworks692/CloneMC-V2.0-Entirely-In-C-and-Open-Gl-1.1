@@ -5,7 +5,7 @@ The github repo is a bit of a mess, but could be fixed soon
 
 ## Recommended to Extract Zip Folder With 7-zip and RENAME EXECUTABLE TO SOMETHING SHORTER as it may fail on some systems, it is recommended before starting the game to change the performance setting to Max FPS before creating/loading a world. Removing sounds/music subfolders in main asset folder can help with performance. Make sure before starting a world to currently disable "New Rendering" for Legacy Rendering as this is the most stable currently, especially in older systems. 
 
-## Update: COMPLETE Major Overhaul to CloneMC, including in Smooth AO lighting, chunk rendering/optimizations, quality improvements in the game such as proper player animations, particle effects, dimension fixes, and so much more which are all considered complete. 
+## Update: COMPLETE Major Overhaul to CloneMC, including in Smooth AO lighting, chunk rendering/optimizons, quality improvements in the game such as proper player animations, particle effects, dimension fixes, and so much more which are all considered complete. 
 
 Smooth Lighting Figured out With Open GL_Smooth functions for directional shading which calculates brightness individually for each of the four vertices of a block face
 
