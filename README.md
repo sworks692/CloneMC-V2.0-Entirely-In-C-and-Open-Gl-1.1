@@ -3,7 +3,7 @@ CloneMC is a recreation of Beta 1.7.3 designed to run especially on older system
 
 The github repo is a bit of a mess, but could be fixed soon
 
-## Recommended to Extract Zip Folder With 7-zip and RENAME EXECUTABLE TO SOMETHING SHORTER as it may fail on some systems, it is recommended before starting the game to change the performance setting to Max FPS before creating/loading a world. Removing sounds/music subfolders in main asset folder can help with performance. Make sure before starting a world to currently disable "New Rendering" for Legacy Rendering as this is the most stable currently, especially in older systems, and set the Fog Mode to Limited for the best view, though Normal Mode looks fine. 
+## Recommended to Extract Zip Folder With 7-zip and RENAME EXECUTABLE TO SOMETHING SHORTER as it may fail on some systems, it is recommended before starting the game to change the performance setting to Max FPS before creating/loading a world. Removing sounds/music subfolders in main asset folder can help with performance. Make sure before starting a world to currently disable "New Rendering" for Legacy Rendering as this is the most stable currently, especially in older systems.
 
 ## Update: COMPLETE Major Overhaul to CloneMC, including Smooth AO lighting, chunk rendering/optimizons, quality improvements in the game such as proper player animations, particle effects, dimension fixes, and so much more which are all considered complete. 
 
