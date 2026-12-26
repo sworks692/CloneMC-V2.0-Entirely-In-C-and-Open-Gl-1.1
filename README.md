@@ -18,7 +18,6 @@ The github repo is a bit of a mess, but could be fixed soon
 - Added Proper Mob AI and Animations
 - Mipmap Level 2 Standardized so far distance terrain looks like the real deal
 - WinMM support now has 8 simultaneous effect channels with priority based allocation with sound rejection and reusable audio buffers, though legacy WinMM support can still only use one reusable output channel.
-- 
 
 Smooth Lighting was figured out where Open GL_Smooth functions for directional shading which calculates brightness individually for each of the four vertices of a block face
 
