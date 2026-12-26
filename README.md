@@ -7,13 +7,16 @@ The github repo is a bit of a mess, but could be fixed soon
 
 ## Update: COMPLETE Major Overhaul to CloneMC, including Smooth AO lighting, chunk rendering/optimizons, quality improvements in the game such as proper player animations, particle effects, dimension fixes, and so much more which are all considered complete. 
 
-Smooth Lighting Figured out With Open GL_Smooth functions for directional shading which calculates brightness individually for each of the four vertices of a block face
+Smooth Lighting was figured out where Open GL_Smooth functions for directional shading which calculates brightness individually for each of the four vertices of a block face
 
 <img width="1280" height="649" alt="2026-11-11_18 44 56" src="https://github.com/user-attachments/assets/22a200cd-08ba-4dce-ba14-cc2a23ed9c78" />
 
 ### Chunk Rendering Optimizations and Optional Massive Accleration with Open GL 1.5 VBOS "Advanced Open GL Actually Works If Supported" 
 
+
 <img width="1280" height="720" alt="2026-12-23_16 17 27" src="https://github.com/user-attachments/assets/ef7aabfc-03a1-4df4-9f3c-49b18e7675f6" />
+
+
 
 This was because CloneMC had terrain in 16x16x16 rendering sections which during mesh generation examined each of these blocks for hidden faces, generated visibly textured block faces, and to calculate lighting. Frustum culling helped remove sections out of camera's viewing volume a little while caching geometry per frame rebuilding budgets to reduce CPU workload mainly and frame spikes. What Open Gl 1.5 does with the helps of VBOs, allows functions like glBufferSubData and glMultiDrawArrays to reduce CPU to GPU communication and to remain vertex data in graphics memory for repeated rendering. THIS ALONE INCREASED THE FRAME RATE TO 3X. However for windows 95/98 systems, open gl 1.5 usually can't work on these systems as this GL version wasn't introduced when these systems were around so the base open gl 1.1 is still used though improvements were also slightly still made to performance overall. 
 
