@@ -4,4 +4,6 @@ Make sure the code is organized and with metadata to make sure it works and is r
 
 Currently entire zip file for each version is stored into main branch because of it way before, being easier in my end and had glitches instead of adding proper releases. 
 Might fix this soon, but full zip file with fixed code and compiled executable in pull request is recommended for review. 
+
+Issues or Recommendations for CloneMC in issues tab are also allowed
  
